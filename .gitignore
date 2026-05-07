@@ -24,3 +24,10 @@ dist/
 build/
 .cache/
 coverage/
+
+# Local documentation / personal folders
+.claude/
+projet/
+Captures/
+VALIDATION-COHERENCE.md
+VALIDATION-FINALE.md

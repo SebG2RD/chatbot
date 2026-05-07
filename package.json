@@ -1,0 +1,28 @@
+{
+  "name": "chatbot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "chatbot.js",
+  "scripts": {
+    "start": "node chatbot.js",
+    "demo": "node chatbot.js --demo",
+    "system-test": "node chatbot.js --system-test",
+    "summary": "node chatbot.js --summary",
+    "translate": "node chatbot.js --translate",
+    "compare": "node chatbot.js --compare",
+    "rag": "node chatbot.js --rag",
+    "rag:index": "node create-index.js",
+    "rag:test": "node rag-pipeline.js",
+    "test": "node scripts/test-j5.js",
+    "test:j5": "node scripts/test-j5.js",
+    "test:citations": "node scripts/test-citations.js",
+    "test:api": "node scripts/test-api.js",
+    "test:api:all": "node scripts/test-api.js all"
+  },
+  "keywords": [],
+  "author": "Yanis et Seb",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}

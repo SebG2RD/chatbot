@@ -1,0 +1,94 @@
+# Intelligence Artificielle et Chatbots
+
+## Qu'est-ce qu'un chatbot ?
+
+Un chatbot est un programme informatique capable de converser avec un humain via une interface textuelle. Les chatbots modernes utilisent l'intelligence artificielle, notamment les modèles de langage comme GPT, pour comprendre et générer des réponses naturelles.
+
+### Histoire des chatbots
+
+Les premiers chatbots datent des années 1960 avec ELIZA, créé par Joseph Weizenbaum. ELIZA simulait un psychothérapeute en reformulant les questions de l'utilisateur. Depuis, les chatbots ont évolué considérablement grâce aux progrès en apprentissage automatique.
+
+## Intelligence Artificielle Générative
+
+L'IA générative désigne les systèmes capables de créer du contenu nouveau : texte, images, code, musique, etc. Ces systèmes apprennent des patterns dans les données d'entraînement pour générer de nouveaux contenus similaires.
+
+### Modèles de langage
+
+Les Large Language Models (LLM) comme GPT, BERT ou Llama sont entraînés sur d'énormes quantités de texte. Ils excellent dans :
+- Compréhension du langage naturel
+- Génération de texte cohérent
+- Traduction automatique
+- Résumé de documents
+- Réponse à des questions
+
+### Limites des LLM
+
+Malgré leurs capacités impressionnantes, les LLM ont des limites :
+- Ils peuvent produire des informations incorrectes (hallucinations)
+- Leur connaissance est limitée à leurs données d'entraînement
+- Ils ne "comprennent" pas vraiment le monde comme les humains
+- Ils peuvent être biaisés selon leurs données d'entraînement
+
+## Tool Use et Agents
+
+Le Tool Use permet aux assistants IA d'utiliser des outils externes pour accomplir des tâches spécifiques. Par exemple :
+- Calculatrices pour les opérations mathématiques
+- APIs météorologiques pour les prévisions
+- Bases de données pour rechercher des informations
+- Outils de programmation pour exécuter du code
+
+### Architecture d'un agent
+
+Un agent IA typique suit cette architecture :
+1. Réception de la requête utilisateur
+2. Analyse et planification
+3. Utilisation d'outils si nécessaire
+4. Synthèse de la réponse finale
+5. Apprentissage continu (dans les systèmes avancés)
+
+## Retrieval-Augmented Generation (RAG)
+
+Le RAG combine les capacités génératives des LLM avec la recherche d'informations externes. Le processus :
+
+1. **Indexing** : Préparation et indexation des documents sources
+2. **Retrieval** : Recherche des informations pertinentes
+3. **Generation** : Génération de la réponse basée sur le contexte retrouvé
+
+### Avantages du RAG
+
+- Réduction des hallucinations
+- Connaissance actualisée (au-delà des données d'entraînement)
+- Transparence des sources
+- Meilleure fiabilité pour les questions factuelles
+
+## Bonnes pratiques pour les chatbots
+
+### Design de l'interface
+- Garder les réponses claires et concises
+- Fournir un feedback immédiat
+- Offrir des options de clarification
+
+### Gestion des erreurs
+- Prévoir les cas d'échec
+- Fournir des messages d'erreur utiles
+- Offrir des alternatives
+
+### Éthique et sécurité
+- Respecter la vie privée
+- Éviter les biais discriminatoires
+- Être transparent sur les limitations
+- Ne pas prétendre à une intelligence humaine
+
+## Perspectives d'avenir
+
+L'avenir des chatbots passe par :
+- Meilleure intégration multimodale (texte + image + voix)
+- Agents plus autonomes capables de tâches complexes
+- Interfaces plus naturelles et intuitives
+- Applications spécialisées dans des domaines spécifiques
+
+### Défis à relever
+- Réduction de la consommation énergétique
+- Amélioration de la sécurité et de la fiabilité
+- Gestion des biais et de l'équité
+- Adaptation culturelle et linguistique

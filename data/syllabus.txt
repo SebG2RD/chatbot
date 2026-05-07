@@ -1,0 +1,52 @@
+# Syllabus — Module IA générative et RAG
+
+## Présentation du module
+
+Le module "IA générative et RAG" est un cours intensif d'une semaine destiné aux étudiants de Bac+3 en informatique. Il vise à donner une compréhension pratique des grands modèles de langage (LLM), du Tool Use et du Retrieval-Augmented Generation. La pédagogie est centrée sur la pratique : chaque journée comporte un TP de 3 à 4 heures qui prolonge le projet de la veille.
+
+## Public visé
+
+Étudiants Bac+3 en développement web ou informatique générale, ayant déjà manipulé Node.js et un terminal. Aucun prérequis en machine learning n'est exigé. Les étudiants n'ayant jamais utilisé une API REST devront se mettre à niveau avant le Jour 2.
+
+## Objectifs pédagogiques
+
+À la fin du module, l'étudiant doit être capable de :
+- appeler un modèle de langage via une API et gérer les erreurs courantes
+- structurer une conversation avec un system prompt, un historique et plusieurs providers
+- implémenter une boucle de Tool Use simple
+- charger un corpus, le découper en chunks et l'indexer dans une base vectorielle
+- écrire une fonction retrieveContext et une fonction generateCompletion séparées
+- assembler une pipeline RAG complète et la brancher sur un chatbot
+- évaluer la qualité d'une réponse RAG et identifier les hallucinations
+
+## Planning de la semaine
+
+- Jour 1 : prise en main des LLM, premiers appels API, exercices guidés.
+- Jour 2 : architecture du chatbot, system prompt, historique, multi-providers.
+- Jour 3 : Tool Use, premier retrieval naïf basé sur les mots-clés.
+- Jour 4 : pipeline RAG complète avec embeddings et base vectorielle.
+- Jour 5 : garde-fous, gestion des coûts, citations, "je ne sais pas", évaluation.
+
+Chaque journée commence par un rappel de 30 minutes et se termine par un point oral de 15 minutes où chaque binôme présente l'état de son projet.
+
+## Modalités pratiques
+
+Le module se déroule en présentiel, du lundi au vendredi, de 9h00 à 17h30. La pause déjeuner est fixée de 12h30 à 13h30. Une pause de 15 minutes est prévue le matin et l'après-midi. La salle est équipée de postes Linux mais les étudiants peuvent travailler sur leur machine personnelle s'ils le souhaitent.
+
+Le travail en binôme est recommandé mais non obligatoire. Un étudiant qui travaille seul ne sera pas pénalisé sur le barème.
+
+## Évaluation
+
+L'évaluation porte sur deux livrables :
+- le projet final, présenté oralement le vendredi à partir de 14h00 (note sur 15 points)
+- la qualité du dépôt Git tout au long de la semaine, vérifiée chaque soir (note sur 5 points)
+
+Le barème détaillé du projet est précisé dans le brief de projet. Un étudiant absent à la soutenance sans justificatif obtient la note de zéro pour cette partie.
+
+## Outils et environnement
+
+Les outils utilisés tout au long de la semaine sont : Node.js version 18 ou supérieure, un éditeur au choix (VS Code recommandé), Git, et un fichier .env pour stocker les clés API. Les providers utilisés sont Mistral, Groq et Hugging Face. Aucun de ces providers ne nécessite de carte bancaire pour les volumes du module.
+
+## Communication
+
+Les annonces officielles passent par le canal Discord du module. Les questions techniques se posent dans le salon #aide-tp. Les questions confidentielles passent par message direct au formateur. Le délai de réponse moyen est de deux heures pendant les heures ouvrées.

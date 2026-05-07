@@ -1,0 +1,57 @@
+# Brief de projet — Chatbot RAG sur corpus privé
+
+## Contexte du projet
+
+Le projet final du module consiste à construire un chatbot capable de répondre à des questions sur un corpus privé fourni. Le chatbot doit s'appuyer sur une pipeline RAG complète : chargement du corpus, découpage en chunks, vectorisation, indexation, retrieval et génération de la réponse finale. Le projet prolonge directement l'assistant développé au cours des Jours 2 et 3.
+
+## Livrables attendus
+
+À la soutenance du vendredi, le binôme doit présenter :
+- un dépôt Git contenant le code complet et un README détaillé
+- un corpus privé d'au moins trois fichiers texte cohérents
+- un script create-index.js qui construit l'index vectoriel
+- un fichier rag-pipeline.js qui orchestre la pipeline de bout en bout
+- des fonctions retrieveContext et generateCompletion clairement séparées
+- un chatbot interactif branché sur la pipeline
+
+Le code doit fonctionner immédiatement après un npm install et un node create-index.js, sans manipulation manuelle. Toute clé API doit être lue depuis un fichier .env, jamais codée en dur.
+
+## Critères d'évaluation
+
+Le projet est noté sur 20 points. Le barème détaillé est :
+- structure et relance du projet existant : 2 points
+- chargement et chunking du corpus : 3 points
+- embeddings et indexation : 3 points
+- fonction retrieveContext : 4 points
+- fonction generateCompletion : 4 points
+- chatbot RAG utilisable et stable : 2 points
+- README et explication orale : 2 points
+- bonus qualité d'évaluation ou architecture propre : 1 point
+
+Un projet qui obtient moins de 8 points est considéré comme non rendu et l'étudiant doit présenter une version corrigée la semaine suivante.
+
+## Stratégie de chunking attendue
+
+Le chunking doit être justifié dans le README. Une stratégie acceptable est : chunks d'environ 400 à 600 caractères, avec un chevauchement de 50 à 150 caractères, en respectant les frontières de paragraphes quand c'est possible. Un chunking par phrase isolée est trop fin ; un chunking par fichier entier est trop grossier.
+
+## Choix du modèle d'embeddings
+
+Le modèle d'embeddings recommandé pour le projet est mistral-embed (1024 dimensions), accessible via l'API Mistral avec la même clé que pour la génération. Une alternative gratuite via Hugging Face est tolérée mais demande plus d'efforts de configuration.
+
+## Test obligatoire de qualité
+
+Le binôme doit tester son chatbot avec au moins quatre types de questions et documenter les réponses dans le README :
+1. une question simple, dont la réponse est explicitement présente dans le corpus
+2. une question reformulée (mots différents mais même intention)
+3. une question croisée qui exige de combiner deux documents
+4. une question hors corpus dont la réponse n'existe pas
+
+Pour la question hors corpus, le système doit échouer proprement en disant qu'il ne sait pas, sans inventer de réponse. Un système qui hallucine sur la question hors corpus perd automatiquement 2 points.
+
+## Limites à documenter
+
+Le README doit lister les limites observées : taille maximale du corpus testé, qualité du retrieval sur des questions ambiguës, comportement face à une question en langue différente du corpus, sensibilité aux fautes d'orthographe, et coût approximatif d'une requête en tokens.
+
+## Soutenance orale
+
+La soutenance dure 15 minutes par binôme : 8 minutes de présentation, 5 minutes de démonstration en direct, 2 minutes de questions. Chaque membre du binôme doit prendre la parole. La démo doit inclure au moins une question hors corpus pour montrer le comportement de garde-fou.

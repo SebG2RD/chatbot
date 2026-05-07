@@ -1,0 +1,71 @@
+# FAQ étudiante — Module IA générative et RAG
+
+## Inscription et accès
+
+### Comment je récupère mes clés API ?
+
+Les clés API sont fournies au début du Jour 1 sur une fiche papier. Si tu as perdu ta fiche, demande au formateur sur le canal Discord en message direct. Ne partage jamais une clé API en clair sur le canal public, même par capture d'écran.
+
+### Que faire si une clé ne fonctionne plus ?
+
+Si une clé Mistral, Groq ou Hugging Face renvoie une erreur 401 ou 403, vérifie d'abord que tu n'as pas inversé deux providers dans ton .env. Si la clé est correcte mais bloquée, contacte le formateur : il peut régénérer une clé en moins de 30 minutes pendant les heures ouvrées.
+
+### Je peux utiliser ma propre clé OpenAI ?
+
+Oui, tu peux ajouter ta propre clé OpenAI ou Anthropic à ton .env si tu en as une, mais le projet doit rester fonctionnel avec au moins un des trois providers fournis. La correction est faite uniquement avec Mistral et Groq.
+
+## Rendus et délais
+
+### Quel est le format de rendu attendu ?
+
+Le rendu se fait sous forme d'un dépôt Git public ou partagé avec le formateur. Le dépôt doit contenir un README à la racine, le code source, et un dossier data avec le corpus utilisé. Les clés API ne doivent jamais être commitées : un .gitignore correct est obligatoire.
+
+### Quelle est la deadline du rendu final ?
+
+La deadline du rendu final est le vendredi à 13h30, juste avant la soutenance. Tout rendu après cette heure est pénalisé d'un point par tranche de 30 minutes de retard, dans la limite de cinq points. Au-delà de deux heures, le rendu n'est plus accepté.
+
+### Et si je ne finis pas le projet ?
+
+Un projet incomplet mais bien documenté vaut toujours mieux qu'un projet abandonné. Documente ce qui marche, ce qui ne marche pas, et explique pourquoi dans le README. Les correcteurs valorisent l'honnêteté et la qualité du raisonnement, pas seulement la complétion.
+
+## Travail en binôme
+
+### Comment trouver un binôme ?
+
+Le formateur ouvre un fil "recherche binôme" sur Discord le lundi matin. Tu peux aussi changer de binôme entre les journées si nécessaire, à condition de prévenir le formateur avant le début du TP.
+
+### Que faire si mon binôme abandonne en cours de semaine ?
+
+Préviens le formateur le plus tôt possible. Tu pourras finir seul sans pénalité, ou être réaffecté à un autre binôme si un autre étudiant est dans le même cas.
+
+### Le travail est-il évalué individuellement ?
+
+Oui, même en binôme, chaque étudiant doit pouvoir expliquer chaque partie du code à l'oral. Une question type "explique ce que fait cette fonction" peut être posée à n'importe lequel des deux membres pendant la soutenance.
+
+## Outils techniques
+
+### Quelle version de Node.js utiliser ?
+
+Node.js version 18 ou supérieure est requise, principalement parce que la fonction fetch native est utilisée dans le projet sans dépendance externe. Si tu es bloqué sur une version inférieure, installe nvm pour gérer plusieurs versions de Node.
+
+### Mes appels API sont lents, est-ce normal ?
+
+Une latence de 1 à 5 secondes par appel est normale. Si la latence dépasse 15 secondes, vérifie ta connexion internet et la charge du provider. Groq est généralement le plus rapide, Mistral est intermédiaire, Hugging Face peut être lent en heures de pointe.
+
+### Je dépasse les quotas, que faire ?
+
+Les quotas gratuits sont largement suffisants pour le module si tu ne fais pas de boucles infinies par accident. Si tu dépasses, attends le reset (souvent toutes les minutes ou toutes les heures selon le provider), ou bascule sur un autre provider.
+
+## Aide et support
+
+### Où poser une question technique ?
+
+Le canal #aide-tp sur Discord est l'endroit où poser une question technique. Avant de poser, vérifie que la question n'a pas déjà été posée dans les dernières 24 heures et inclus toujours le message d'erreur exact. Une question bien posée reçoit généralement une réponse en moins d'une heure.
+
+### Le formateur répond-il le soir ou le week-end ?
+
+Le formateur ne répond pas après 19h00 ni le week-end, sauf urgence avant la soutenance du vendredi. Pour les questions de fond, privilégie les heures ouvrées du module.
+
+### Et si la question vient d'un bug du sujet ?
+
+Si tu identifies un bug ou une incohérence dans l'énoncé d'un TP, signale-le immédiatement sur #aide-tp. Le formateur publie une errata consolidée chaque soir si nécessaire.
